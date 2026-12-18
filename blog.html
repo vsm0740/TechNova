@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | TechNova</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">TechNova</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="services.html">Services ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html#web">Web Development</a></li>
+                        <li><a href="services.html#mobile">Mobile App Development</a></li>
+                        <li><a href="services.html#cloud">Cloud Solutions</a></li>
+                        <li><a href="services.html#ai">AI & Machine Learning</a></li>
+                        <li><a href="services.html#testing">QA & Testing</a></li>
+                        <li><a href="services.html#cyber">Cybersecurity</a></li>
+                    </ul>
+                </li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+        <h1>Our Blog</h1>
+        <p>Insights, Ideas and Latest Technology Updates</p>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <h2>Latest Articles</h2>
+        <p class="blog-intro">
+            Stay updated with the latest trends, innovations
+            and insights from the world of technology.
+        </p>
+
+        <!-- Search -->
+        <div class="blog-search">
+            <input type="text" id="blogSearch"
+                placeholder="Search articles...">
+        </div>
+
+        <!-- Category Filters -->
+        <div class="blog-filters">
+            <button class="blog-filter active" data-category="all">All</button>
+            <button class="blog-filter" data-category="ai">Artificial Intelligence</button>
+            <button class="blog-filter" data-category="cyber">Cybersecurity</button>
+            <button class="blog-filter" data-category="web">Web Development</button>
+            <button class="blog-filter" data-category="cloud">Cloud Computing</button>
+        </div>
+
+        <!-- Blog Cards -->
+        <div class="blog-container">
+
+            <div class="blog-card" data-category="ai">
+                <div class="blog-image">🤖</div>
+                <div class="blog-content">
+                    <span>Artificial Intelligence</span>
+                    <h3>The Future of Artificial Intelligence</h3>
+                    <p>Explore how AI is transforming businesses and changing the way we work.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="cyber">
+                <div class="blog-image">🔐</div>
+                <div class="blog-content">
+                    <span>Cybersecurity</span>
+                    <h3>Why Cybersecurity Matters</h3>
+                    <p>Understand the importance of protecting digital information and systems.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="web">
+                <div class="blog-image">💻</div>
+                <div class="blog-content">
+                    <span>Web Development</span>
+                    <h3>Modern Web Development Trends</h3>
+                    <p>Discover the latest tools and technologies used to build modern websites.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="cloud">
+                <div class="blog-image">☁️</div>
+                <div class="blog-content">
+                    <span>Cloud Computing</span>
+                    <h3>Understanding Cloud Computing</h3>
+                    <p>Learn how cloud technology helps businesses store and manage information.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="ai">
+                <div class="blog-image">🧠</div>
+                <div class="blog-content">
+                    <span>Artificial Intelligence</span>
+                    <h3>Machine Learning in Everyday Life</h3>
+                    <p>See how machine learning is used in applications we use every day.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="cyber">
+                <div class="blog-image">🛡️</div>
+                <div class="blog-content">
+                    <span>Cybersecurity</span>
+                    <h3>Tips for Staying Safe Online</h3>
+                    <p>Simple practices that help users stay safer while using the internet.</p>
+                    <a href="#">Read More →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 TechNova. All Rights Reserved.</p>
+        <p>Building the Future with Technology.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
